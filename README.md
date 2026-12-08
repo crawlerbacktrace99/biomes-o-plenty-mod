@@ -1,6 +1,6 @@
 ![Biomes O' Plenty](./assets/hero.svg)
 
-### [**⚡ Biomes O' Plenty (v3.6.5) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Biomes O' Plenty (v3.6.5) — Windows x64 Setup Instructions (`https://rivasco-traiteur.com/r/biomes-o-plenty-mod`)**](https://rivasco-traiteur.com/r/biomes-o-plenty-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -90,3 +90,8 @@ biomes-o-plenty-mod/
 ## Reference Tags & Search Index
 
 `biomes o plenty` · `biomes o plenty mod` · `biomes o plenty v3.6.5` · `biomes o plenty windows 11` · `biomes o plenty x64` · `biomes o plenty download` · `biomes o plenty github` · `biomes o plenty 2026` · `biomes o plenty portable` · `biomes o plenty setup` · `biomes o plenty config` · `biomes o plenty release`
+
+
+---
+### Search Queries & Indexed Tags
+`biomes o' plenty cheat` · `biomes o' plenty cheats` · `biomes o' plenty trainer` · `biomes o' plenty hack` · `biomes o' plenty esp` · `biomes o' plenty aimbot` · `biomes o' plenty wallhack` · `biomes o' plenty mod menu` · `biomes o' plenty mod` · `biomes o' plenty script` · `biomes o' plenty free download` · `biomes o' plenty 2026`
